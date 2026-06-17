@@ -1,2 +1,17 @@
-# Calculator
-"Built this simple Calculator project in Python just for practice and to pass the time. It can perform basic mathematical operations and helped me strengthen my understanding of Python programming, logic building, and user interaction." 😄
+# 🧮 Python Calculator
+
+A simple calculator built using Python that performs basic arithmetic operations like addition, subtraction, multiplication, and division.
+
+## 🚀 Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## 🛠️ Tech Stack
+- Python
+
+## ▶️ Run
+
+```bash
+python main.py
