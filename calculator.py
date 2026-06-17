@@ -111,7 +111,7 @@ def get_number(prompt):
 
 def display_menu():
     """Display calculator menu."""
-    print("\n========== CALCULATOR MENU ==========")
+    print("\n========== CALCULATOR MENU ============")
     print("1. Addition (+)")
     print("2. Subtraction (-)")
     print("3. Multiplication (*)")
@@ -122,7 +122,7 @@ def display_menu():
     print("8. Show History")
     print("9. Clear History")
     print("0. Exit")
-    print("=====================================")
+    print("========================================")
 
 
 # ----------------------------
